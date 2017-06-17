@@ -1,7 +1,7 @@
 Stage name: Feng Way
 Full name: Secret<br />
 Nickname: Way
-Gender: Male
+#Gender: Male
 Nationality: Vietnam
 Birthdate : 1988/May/15
 Language : Vietnamese, Japanese, English
